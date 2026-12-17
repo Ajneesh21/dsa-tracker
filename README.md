@@ -36,4 +36,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Ajneesh21/dsa-tracker/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Ajneesh21/dsa-tracker/tree/master/0102-binary-tree-level-order-traversal) |
+## Array
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Ajneesh21/dsa-tracker/tree/master/0217-contains-duplicate) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Ajneesh21/dsa-tracker/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Ajneesh21/dsa-tracker/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
